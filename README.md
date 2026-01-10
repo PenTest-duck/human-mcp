@@ -1,5 +1,7 @@
 # Human MCP
 
+<a href="https://cursor.com/en-US/install-mcp?name=human-mcp&config=eyJjb21tYW5kIjoidXYgcnVuIC0tZGlyZWN0b3J5IC9Vc2Vycy9wZW50ZXN0LWR1Y2svRGVza3RvcC9odW1hbi1tY3AgcHl0aG9uIG1haW4ucHkifQ%3D%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add human-mcp MCP server to Cursor" height="32" /></a>
+
 A human-in-the-loop MCP server for coding agents. Enables AI assistants to ask questions and delegate tasks to human developers via a simple popup interface.
 
 ## Tools
